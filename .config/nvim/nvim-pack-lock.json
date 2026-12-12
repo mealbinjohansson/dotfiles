@@ -1,0 +1,20 @@
+{
+  "plugins": {
+    "fzf-lua": {
+      "rev": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf",
+      "src": "https://github.com/ibhagwan/fzf-lua"
+    },
+    "gruvbox.nvim": {
+      "rev": "48262cda6a8a921b159c8ec3e21b48ccd870b7b2",
+      "src": "https://github.com/ellisonleao/gruvbox.nvim"
+    },
+    "mini.trailspace": {
+      "rev": "50b96b876a3d599d7d61696ba947ac02f890ab74",
+      "src": "https://github.com/nvim-mini/mini.trailspace"
+    },
+    "nvim-lspconfig": {
+      "rev": "679e0746bcc04d523235fe5c3af5a11bd5edf75d",
+      "src": "https://www.github.com/neovim/nvim-lspconfig"
+    }
+  }
+}
