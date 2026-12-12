@@ -1,0 +1,4 @@
+font-family = Input Mono
+background = #000000
+theme = Gruvbox Dark Hard
+app-notifications = no-clipboard-copy
